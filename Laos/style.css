@@ -1,0 +1,25 @@
+#boxb{
+    box-sizing: border-box;
+    height: 200px;
+    width:300px;
+    background-color: red;
+    position: relative;
+}
+
+.first{
+    background-color: darkblue;
+    height:100px;
+    width:300px;
+    position: absolute;
+    top:50px;
+}
+
+.second{
+    height: 100px;
+    width:100px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top:50px;
+    left:100px;
+}
